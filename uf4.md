@@ -12,3 +12,15 @@ Clasifica los siguientes servicios reales como **IaaS**, **PaaS** o **SaaS**:
 | 6 | Azure Virtual Machines | X | | |
 | 7 | Microsoft 365 | | | X |
 | 8 | Google App Engine | | X | |
+
+
+## EC4.2 Modelos de despliegue (b)
+
+Distingue entre **cloud pública**, **privada**, **híbrida**, **comunitaria** y **multi-cloud**. Para cada uno de estos escenarios, marca el modelo que mejor se ajusta:
+
+| Escenario | Modelo |
+| :--- | :---: |
+| Una pyme TIC de 10 personas contrata Google Workspace. | **Cloud pública** |
+| Una consultoría IT aloja una aplicación en AWS para un cliente bancario europeo que obliga a mantener todos los datos en la UE. | **Cloud privada** |
+| Varios hospitales públicos catalanes comparten una plataforma de gestión de pruebas médicas. | **Cloud comunitaria** |
+| Una empresa de SaaS distribuye su servicio entre AWS y Azure para evitar depender de un único proveedor. | **Multi-cloud** |
