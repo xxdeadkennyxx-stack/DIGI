@@ -47,3 +47,17 @@ Relaciona cada función con su ejemplo concreto:
 | 2. Intercambio de información | CloudFront CDN |
 | 3. Ejecución de aplicaciones | Azure App Service |
 | 4. Almacenamiento | Amazon S3 |
+
+
+## EC4.5 ¿Edge o cloud? (m)
+
+Decide si cada uno de estos escenarios se debería resolver **en el edge** o **en la cloud**. Justifica cada decisión en una frase:
+
+| Escenario | Edge | Cloud | Justificación |
+| :--- | :---: | :---: | :--- |
+| 1. Un coche autónomo detecta un peligro inminente y debe frenar. | X | | Exige una respuesta instantánea con latencia mínima y no puede depender de la conexión a internet para evitar un accidente. |
+| 2. Una web de comercio electrónico recomienda productos basándose en el historial del cliente. | | X | Requiere consultar grandes volúmenes de datos históricos centralizados y no necesita una respuesta crítica en milisegundos. |
+| 3. Gafas AR que quieren reconocer objetos en menos de 50 ms. | X | | El umbral de latencia inferior a 50 ms solo puede garantizarse procesando las imágenes localmente en el propio dispositivo. |
+| 4. Entrenamiento mensual de un modelo de IA con datos de los últimos 30 días. | | X | Demanda una gran potencia de cálculo y almacenamiento masivo para procesar datos acumulados sin urgencia en tiempo real. |
+| 5. Sensor de una fábrica que debe filtrar lecturas normales y solo enviar alarmas. | X | | Procesar y descartar datos normales en el origen ahorra ancho de banda y evita saturar la red con tráfico innecesario. |
+| 6. Un dispositivo médico que debe seguir funcionando aunque la red caiga. | X | | La disponibilidad crítica para la salud del paciente requiere autonomía local completa ante cualquier fallo de conectividad. |
