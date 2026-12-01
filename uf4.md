@@ -24,3 +24,14 @@ Distingue entre **cloud pública**, **privada**, **híbrida**, **comunitaria** y
 | Una consultoría IT aloja una aplicación en AWS para un cliente bancario europeo que obliga a mantener todos los datos en la UE. | **Cloud privada** |
 | Varios hospitales públicos catalanes comparten una plataforma de gestión de pruebas médicas. | **Cloud comunitaria** |
 | Una empresa de SaaS distribuye su servicio entre AWS y Azure para evitar depender de un único proveedor. | **Multi-cloud** |
+
+
+## EC4.3 ¿Qué gestiona el cliente? (b)
+
+Rellena esta tabla indicando qué **gestiona el cliente** y qué **gestiona el proveedor** en cada nivel:
+
+| Nivel | Qué gestiona el cliente | Qué gestiona el proveedor |
+| :---: | :--- | :--- |
+| **IaaS** | Aplicaciones, datos, entorno de ejecución (*runtime*), *middleware* y sistema operativo. | Virtualización, servidores físicos, almacenamiento y redes. |
+| **PaaS** | Aplicaciones y datos. | Entorno de ejecución (*runtime*), *middleware*, sistema operativo, virtualización, servidores, almacenamiento y redes. |
+| **SaaS** | Únicamente sus datos de usuario y la configuración/acceso de su cuenta. | Toda la pila completa: aplicaciones, datos del sistema, *runtime*, *middleware*, sistema operativo, virtualización, servidores, almacenamiento y redes. |
