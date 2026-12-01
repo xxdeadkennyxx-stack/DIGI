@@ -43,7 +43,7 @@ Relaciona cada función con su ejemplo concreto:
 
 | Función | Ejemplo |
 | :--- | :--- |
-| 1. Procesamiento de datos | Análisis de grandes volúmenes de datos (*Big Data* con Google BigQuery) o entrenamiento de modelos de IA en servidores en la nube. |
-| 2. Intercambio de información | Edición colaborativa en tiempo real en Google Docs o sincronización de datos entre aplicaciones mediante APIs. |
-| 3. Ejecución de aplicaciones | Despliegue y funcionamiento de una aplicación web en Heroku / AWS o uso directo de Salesforce desde el navegador. |
-| 4. Almacenamiento | Guardado de archivos y copias de seguridad en Google Drive, Dropbox o Amazon S3. |
+| 1. Procesamiento de datos | AWS Lambda |
+| 2. Intercambio de información | CloudFront CDN |
+| 3. Ejecución de aplicaciones | Azure App Service |
+| 4. Almacenamiento | Amazon S3 |
