@@ -79,3 +79,35 @@ Completa esta tabla poniendo cada actividad en el **nivel correcto** (cloud, edg
 | Filtrado de una lectura de temperatura dentro del propio sensor. | **Mist** | El procesamiento ligero ocurre directamente embebido en el microcontrolador del propio sensor en el extremo más cercano al dato físico. |
 | Entrenamiento de un modelo de IA con 1 año de datos. | **Cloud** | Exige una capacidad masiva de almacenamiento y potencia de cómputo distribuido que solo ofrecen los centros de datos en la nube. |
 | Pasarela entre críticas dentro de un clúster de dispositivos IoT. | **Fog** *(o **Edge**)* | Coordina la comunicación y toma decisiones locales entre varios nodos IoT de la red cercana sin depender de la conexión externa a internet. |
+
+
+## EC4.7 Ventajas de la cloud en sistemas conectados (m)
+
+1. **Autoescalado:** Aumenta o reduce recursos automáticamente cuando miles de sensores envían picos de datos repentinos, evitando caídas.
+2. **Pago por uso:** Solo se paga por la capacidad consumida en cada momento, sin gastar en servidores propios sobredimensionados para los picos.
+3. **Baja latencia en Europa:** Permite desplegar servidores en distintas regiones europeas cerca de los sensores, mejorando la velocidad y cumpliendo el RGPD.
+4. **Alta disponibilidad:** Si falla un centro de datos, la plataforma sigue funcionando gracias a las copias y réplicas automáticas en otras zonas.
+5. **Menos mantenimiento:** El proveedor gestiona el hardware y las actualizaciones, dejando que la empresa se centre solo en sus datos y clientes.
+
+---
+
+## EC4.8 Arquitectura híbrida para una consultora IT (r)
+
+* **Dónde va cada componente:**
+  * **Edge:** En los propios dispositivos o controladores de cada fábrica para actuar en tiempo real (latencia mínima).
+  * **Fog:** En un servidor o pasarela local dentro de cada planta industrial para recoger y filtrar los datos de los sensores antes de enviarlos fuera.
+  * **Cloud Privada (en la UE):** Para almacenar y procesar los datos de los clientes que exigen por ley o contrato que la información no salga de Europa.
+  * **Cloud Pública:** Para alojar el portal web de la consultora, los paneles generales y el historial de los clientes sin restricciones geográficas.
+
+* **Qué datos viajan entre capas:**
+  * **Sensores → Edge → Fog:** Lecturas rápidas y estados de las máquinas dentro de la red local de la fábrica.
+  * **Fog → Cloud Privada:** Datos confidenciales o regulados de clientes que exigen residencia en la UE.
+  * **Fog → Cloud Pública:** Resúmenes, métricas generales y datos no sensibles para analítica y visualización.
+
+* **Ventajas de la combinación:**
+  * Cumple con los requisitos legales de cada cliente (privacidad en la UE cuando se pide y menor coste en cloud pública cuando no).
+  * Reduce el tráfico de red al filtrar datos en *Edge* y *Fog*, manteniendo la fábrica operativa aunque falle internet.
+
+* **Riesgo principal y cómo mitigarlo:**
+  * **Riesgo:** Mayor complejidad al tener que administrar y proteger varios entornos distintos a la vez (fábricas, nube privada y nube pública).
+  * **Mitigación:** Usar conexiones cifradas (VPN/TLS), un control de acceso unificado y reglas claras para enviar automáticamente los datos de cada cliente al entorno que le corresponde.
